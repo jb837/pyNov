@@ -1,0 +1,13 @@
+bitwise operators
+	x | y	or
+	x ^ y  xor
+	x & y and
+	left shift x << y
+	right shift x >> y
+	~x inversion
+hex to binary and different base maths
+int("oxff", 16)
+divmod(x, y)  tuple with divisor and remainder
+
+video - boolean datatype 
+
